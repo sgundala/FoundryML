@@ -1,0 +1,27 @@
+[project]
+name = "foundryml"
+version = "0.1.0"
+description = "FoundryML — Forge production-ready ML models from any dataset."
+requires-python = ">=3.10"
+dependencies = [
+  "pandas",
+  "numpy",
+  "scikit-learn",
+  "joblib",
+  "pyyaml",
+  "fastapi>=0.128.7",
+  "uvicorn>=0.40.0",
+]
+
+[project.scripts]
+foundryml = "foundryml.cli:main"
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "hatchling>=1.28.0",
+    "pytest>=9.0.2",
+    "ruff>=0.15.0",
+]

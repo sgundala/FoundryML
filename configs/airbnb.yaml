@@ -1,0 +1,19 @@
+dataset_path: data/raw/Airbnb_Open_Data.csv
+target_col: price
+task_type: regression
+test_size: 0.2
+random_state: 42
+
+# platform knobs
+sample_rows: 20000
+max_cardinality: 300
+
+# NEW: fix skewed target distributions (pricing is almost always skewed)
+target_transform: log1p
+
+# NEW: choose how leaderboard picks the best model
+# rmse prefers handling outliers; mae prefers typical error
+primary_metric: rmse
+
+# used by "run" command
+model_name: random_forest

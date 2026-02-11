@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite
+
+# Virtual env
+.venv/
+
+# Models & reports (artifacts)
+models/
+reports/
+
+# OS
+.DS_Store
